@@ -1,0 +1,3 @@
+# Raw run output: streams, structured results and transcript excerpts. Results
+# that matter are recorded in docs/tasks/00b-claude-agent-sdk-spike.md.
+runs/

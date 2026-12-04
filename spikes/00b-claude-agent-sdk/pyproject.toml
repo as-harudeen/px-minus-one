@@ -1,0 +1,7 @@
+[project]
+name = "px-spike-00b"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "claude-agent-sdk==0.2.189",
+]
