@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build outputs
+build/
+dist/
+
+# .NET / desktop
+bin/
+obj/
+*.user
+.vs/
+
+# Local data — PX SQLite DBs and agent transcripts can contain repository content
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# Agent scratch
+.scratchpad/
+.claude/worktrees/
+.claude/settings.local.json
+
+# Misc
+.DS_Store
