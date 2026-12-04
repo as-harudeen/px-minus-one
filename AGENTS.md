@@ -37,6 +37,7 @@ backend/                 Python application core (package `px_backend`), uv proj
     storage/             SQLite repositories, transactions, Alembic migrations, run ledger
 desktop/                 native Windows UI (framework not chosen: WinUI 3 vs Avalonia, see task 00a)
 docs/
+spikes/                  (exists) throwaway Milestone 00 spike code, one folder per task; never imported by product code; deleted after 00g
 ```
 
 ## Commands
