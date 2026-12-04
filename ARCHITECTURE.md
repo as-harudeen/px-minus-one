@@ -22,6 +22,8 @@ A thin index of architectural decisions, with one point-form summary per ADR. Th
 - **Claude Agent SDK behind a PX-defined adapter** ([ADR 003](docs/adrs/003-claude-agent-sdk-behind-adapter.md)). `start / resume / history / session_info / cancel`. One provider in V1.
 - **Provider-owned transcripts, PX-owned hierarchy** ([ADR 004](docs/adrs/004-provider-owned-transcripts.md)). No messages table. History loads lazily through the adapter, and metadata is joined on verified turn anchors.
   - Missing history shows as unavailable. Never regenerate it by asking the model again.
+- **PX sessions never compact; a node caps its context and offers a fork** ([ADR 010](docs/adrs/010-px-sessions-never-compact.md)). The SDK history API drops pre-compaction anchors.
+  - Detect `compact_boundary` and show earlier history as unavailable. Off-switches are defence in depth only (unproven). Conditional on the Real SDK and history gate.
 - **Forks are new sessions with selective inheritance** ([ADR 005](docs/adrs/005-forks-are-new-sessions-with-selective-inheritance.md)). A bounded context seed carries the task objective, repo revision, parent claim, definitions, evidence pointers and the question.
   - Excludes sibling history, unrelated ancestor turns and provider memory. Native full-prefix fork is deferred.
 - **Structured, validated exploration results** ([ADR 003](docs/adrs/003-claude-agent-sdk-behind-adapter.md)). `ExplorationResult` = explanation, relevance, uncertainties, evidence, candidates. Only a validated final result makes candidates actionable.
